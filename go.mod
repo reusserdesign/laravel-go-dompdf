@@ -4,11 +4,11 @@ go 1.27
 
 require (
 	github.com/benoitkugler/go-weasyprint v0.0.16
-	github.com/benoitkugler/pdf v0.0.16
+	github.com/benoitkugler/pdf v0.0.17
 	github.com/benoitkugler/webrender v0.0.15
 	github.com/go-text/typesetting v0.3.6-0.20261001104650-7f66441ebcc8
 	go.laravel.com v0.2.0
-	golang.org/x/image v0.29.0
+	golang.org/x/image v0.48.0
 )
 
 require (
