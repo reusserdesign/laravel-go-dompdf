@@ -4,11 +4,11 @@ go 1.27
 
 require (
 	github.com/benoitkugler/go-weasyprint v0.0.16
-	github.com/benoitkugler/pdf v0.0.16
+	github.com/benoitkugler/pdf v0.0.17
 	github.com/benoitkugler/webrender v0.0.15
 	github.com/go-text/typesetting v0.3.6-0.20261001104650-7f66441ebcc8
 	go.laravel.com v0.4.0
-	golang.org/x/image v0.29.0
+	golang.org/x/image v0.49.0
 )
 
 require (
@@ -40,9 +40,9 @@ require (
 	go.uber.org/atomic v1.12.0 // indirect
 	golang.org/x/crypto v0.59.0 // indirect
 	golang.org/x/net v0.62.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20260928230214-8a89bd6388cc // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260928230214-8a89bd6388cc // indirect
 	google.golang.org/grpc v1.83.2 // indirect
